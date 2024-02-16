@@ -22,8 +22,12 @@ A list of the parameters you can use to create custom prompts for the Reader Gho
 
 ### Other 
 
-* `{{ central_sentences }}` - The most important sentences in the document.
+* `{{ central_sentences }}` -  parameter condenses long documents into key sentences for a succinct summary. 
 * `{{ count_tokens }}` - The number of tokens.
+
+## More on the "central_sentences" parameter
+
+> "The first IF statement checks to see if the document is longer than 1,000 tokens (a token is a language model concept). If it is, then it reduces the document content to the max allowable tokens by extracting an array of key sentences (central_sentences, which uses more AI voodoo magic) from the text and then concatenating them into a single string (join('\n\n')). If it's not too long, then the whole document content is passed." - Daniel Doyon [Reader Newsletter #23](https://readwise.io/reader/shared/01ha2p6ej8fke512v151ngvx3n)
 
 Examples 🤔
 -
@@ -34,8 +38,6 @@ Examples 🤔
 {% for highlight in highlights %}
     {{ highlight.content }}
 ```
-* What is the definition of `{{ selection.raw }}`?
-* What is the definition of "`{{ selection.raw }}`" as used in the sentence "`{{ selection.sentence }}`"?
 
 List of Official Ghostreader Prompts:
 -
