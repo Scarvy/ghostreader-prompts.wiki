@@ -1,9 +1,9 @@
-Welcome to the Ghostreader Guide!
+Welcome to the Ghostreader Guide 📓!
 
 Parameters
 -
 
-A list of the parameters you can use to create custom prompts for the Reader Ghostreader.
+A list of the parameters you can use to create custom prompts for Ghostreader 👻 📚.
 
 ### Selection
 
