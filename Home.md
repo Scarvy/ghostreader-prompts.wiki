@@ -1,3 +1,6 @@
+> [!NOTE]
+> Readwise released an [official guide](https://readwise.notion.site/Ghostreader-Prompts-Guide-work-in-progress-ecfa2720943d43b2bf9b2fb201de37cf). Still a work in progress.
+
 Welcome to the Ghostreader Guide 📓!
 
 Parameters
